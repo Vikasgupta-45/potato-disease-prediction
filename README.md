@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Potato Disease Detection
 
 ## Backend
@@ -32,3 +33,6 @@ Then open the local Vite URL shown by the terminal (usually `http://127.0.0.1:51
 3. Upload or drop a potato leaf image.
 4. Click `Predict`.
 5. The prediction and confidence appear on the page.
+=======
+# potato-disease-prediction
+>>>>>>> fa9fb5c23ffcb79f24e1f19664c88234019767a7
